@@ -1,0 +1,5 @@
+risk_level,transaction_count,pct_of_total,total_amount_usd,avg_risk_score
+CRITICAL,11,0.22,4706.71,75.45
+HIGH,33,0.66,18262.56,64.39
+MEDIUM,168,3.36,61907.57,36.28
+LOW,4788,95.76,518692.56,4.23

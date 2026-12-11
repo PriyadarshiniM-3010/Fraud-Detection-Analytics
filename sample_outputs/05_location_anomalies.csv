@@ -1,0 +1,16 @@
+transaction_id,customer_id,full_name,home_country,prev_tx_country,tx_country,tx_city,amount,minutes_since_prev_tx,is_impossible_travel,risk_score,created_at
+2877,220,Vikram Williams,GB,GB,AU,Sydney,580.93,16.00,True,75,2026-02-21 19:16:00
+2997,291,Mason Garcia,US,US,IN,Delhi,485.22,16.00,True,65,2026-02-23 23:16:00
+2548,258,Ethan Brown,DE,DE,IN,Bengaluru,228.05,19.00,True,30,2026-02-15 23:19:00
+3763,182,Amelia Smith,US,US,IN,Delhi,469.38,20.00,True,65,2026-03-09 17:20:00
+1338,245,Benjamin Johnson,CA,CA,IN,Bengaluru,597.63,20.00,True,65,2026-01-25 09:20:00
+1208,94,Liam Garcia,AU,AU,GB,Birmingham,452.09,27.00,True,65,2026-01-23 00:27:00
+3305,179,Emma Williams,CA,CA,IN,Delhi,931.86,29.00,True,65,2026-03-01 13:29:00
+2488,200,Mason Patel,IN,IN,CA,Vancouver,893.98,30.00,True,65,2026-02-15 02:30:00
+3696,225,Harper Thomas,AU,AU,DE,Munich,519.44,30.00,True,65,2026-03-08 13:30:00
+2184,145,Chloe Williams,US,US,AU,Sydney,250.02,31.00,True,65,2026-02-09 12:31:00
+1048,263,Charlotte Miller,IN,IN,GB,Birmingham,918.88,34.00,True,65,2026-01-20 09:34:00
+857,5,Sophia Johnson,DE,DE,GB,London,448.26,34.00,True,65,2026-01-17 04:34:00
+2215,137,Benjamin White,CA,CA,AU,Melbourne,482.06,35.00,True,65,2026-02-09 22:35:00
+3995,194,James Johnson,GB,GB,AU,Sydney,295.28,35.00,True,30,2026-03-14 04:35:00
+4337,270,Benjamin Moore,CA,CA,GB,Birmingham,311.27,37.00,True,30,2026-03-19 16:37:00
